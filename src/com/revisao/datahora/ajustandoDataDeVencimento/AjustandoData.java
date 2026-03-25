@@ -7,7 +7,7 @@ public class AjustandoData {
 
     public static void main(String[] args) {
 
-        LocalDate dataDeVencimento = LocalDate.of(2025,7,3);
+        LocalDate dataDeVencimento = LocalDate.of(2025,7,5);
         int adiamentoMeses = 3;
         LocalDate mesesAdiantados = dataDeVencimento.plusMonths(adiamentoMeses);
         DateTimeFormatter formato = DateTimeFormatter.ofPattern("dd-MM-yyyy");

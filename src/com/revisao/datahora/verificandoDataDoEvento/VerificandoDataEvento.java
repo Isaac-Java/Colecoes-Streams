@@ -6,7 +6,7 @@ public class VerificandoDataEvento {
 
     public static void main(String[] args) {
 
-        LocalDate dataEvento = LocalDate.of(2026,9,14);
+        LocalDate dataEvento = LocalDate.of(2026,9,13);
         LocalDate dataAtual = LocalDate.of(2026,3,7);
 
         System.out.println("Data do evento: " +dataEvento);
